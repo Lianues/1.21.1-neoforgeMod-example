@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# NeoForge / Minecraft 运行目录
+run/
+runs/
+logs/
+crash-reports/
+
+# 生成资源（如果你使用 runData 生成并拷贝到 src/generated）
+src/generated/
+
+# 临时文件
+*.log
+*.tmp
+*.swp
+
+# Java 崩溃日志
+hs_err_pid*
+replay_pid*
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS 文件
+.DS_Store
+Thumbs.db
+
+# 保留这些文件（用于他人直接构建）
+!gradlew
+!gradlew.bat
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
